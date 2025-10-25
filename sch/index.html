@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> 
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>Code By SRG</h1>
+
+    <div class="main_div" id="main_div">
+        <h3>WatermarkAdder</h5>
+            <br><hr><br>
+        <img src="my_logo.png" alt="" class="mimg" id="mimg">
+        <br><br><hr><br>
+        <div class="">
+            <label for="pickImage">PickImage</label>
+            <input type="file" id="pickImage" accept="*/image" onchange="pickImage(event)">
+            <br><br><a class="btn2" id="downloadBtn">Download</button>
+            <br><br><label for="bulkImage">ImgBulck</label>
+            <input type="file" id="bulkImage" accept="*/image" multiple onchange="bulkImage(event)">
+
+        </div>
+        
+    </div>
+</body>
+<script src="scripts/watermarkjs.js"></script>
+
+<script src="script.js"></script>
+</html>
