@@ -57,11 +57,11 @@ function drawWatermark() {
     ctx.fillText("KU/WELLAWA CENTRAL COLLEGE", 100, canvas.height - barHeight + 60);
 
     ctx.font = "bold 28px Arial";
-    ctx.fillText("2025", canvas.width - 100, canvas.height - barHeight + 50);
+    ctx.fillText("2026", canvas.width - 100, canvas.height - barHeight + 50);
 
     ctx.font = "12px Arial";
     ctx.fillStyle = "#ccc";
-    ctx.fillText("© 2025 Wellawa Central College. All rights reserved.", 100, canvas.height - 15);
+    ctx.fillText("© 2026 Wellawa Central College. All rights reserved.", 100, canvas.height - 15);
 
     // You can add more logos or badges on the right similarly
 
